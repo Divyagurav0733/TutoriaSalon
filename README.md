@@ -48,14 +48,12 @@ Built with the MERN stack: MongoDB, Express, React, and Node.js.
 - **Booking management** with filters for date, gender, and status
 - **Edit booking**: change the date, time, status, or admin note
 - **Cancel booking** from the admin panel, with an optional reason saved on the booking
-- **WhatsApp message link**: prepares a pre-filled WhatsApp message for the customer, which the admin sends from WhatsApp
 - **Statistics page** with charts for:
   - Top services and top stylists
   - Bookings and revenue over the last 30 days
   - Revenue and bookings over the last 6 months
   - Breakdowns by status, gender, and payment method
   - Summary cards for total bookings, revenue, unique customers, and today's bookings
-- **Power BI panel** (optional): paste the embed link of a published Power BI report to display it on the Statistics page. The link is saved in that browser only.
 
 ---
 
@@ -69,7 +67,6 @@ Built with the MERN stack: MongoDB, Express, React, and Node.js.
 | Authentication | JSON Web Tokens (jsonwebtoken), bcryptjs |
 | Development tools | Nodemon, Morgan, dotenv |
 | Styling | Plain CSS (`index.css`, `StatisticsPage.css`) and inline style objects |
-| Deployment | Vercel (frontend), Render (backend), MongoDB Atlas (database) |
 
 ---
 
@@ -173,7 +170,7 @@ tutoria/
 ### 1. Clone and install
 
 ```bash
-git clone <your-repo-url> tutoria
+git clone <your-repo-url>
 cd tutoria
 npm run install:all
 ```
@@ -358,20 +355,6 @@ No online payment gateway is integrated.
 
 ---
 
-## Deployment
-
-The application is designed for the following hosting setup:
-
-- **Database:** MongoDB Atlas. Allow network access from the backend host and put the connection string in `MONGO_URI`.
-- **Backend:** Render Web Service. Root directory `backend`, build command `npm install`, start command `node server.js`.
-- **Frontend:** Vercel. Root directory `frontend`, framework preset Vite, output directory `dist`.
-
-Full steps are in [DEPLOY.md](./DEPLOY.md). After deploying, set `FRONTEND_URL` on the backend to the Vercel address so CORS allows requests from the frontend.
-
-Make sure the production build of the frontend points to the deployed backend URL and not to `localhost`.
-
----
-
 ## License
 
-This project is for educational and portfolio use. Add a license file before publishing or reusing the code.
+This project is for educational and portfolio use
