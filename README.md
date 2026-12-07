@@ -19,7 +19,6 @@ Built with the MERN stack: MongoDB, Express, React, and Node.js.
 - [API Reference](#api-reference)
 - [How Booking Works](#how-booking-works)
 - [Payment](#payment)
-- [Deployment](#deployment)
 - [License](#license)
 
 ---
